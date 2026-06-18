@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "taskku-app",
+          "appId": "1:530293043583:android:e6e98fe068581f4fa2ea4a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "taskku-app",
+          "configurations": {
+            "android": "1:530293043583:android:e6e98fe068581f4fa2ea4a",
+            "ios": "1:530293043583:ios:ddedea22c0938beda2ea4a",
+            "macos": "1:530293043583:ios:ddedea22c0938beda2ea4a",
+            "web": "1:530293043583:web:36ace5fd9e618471a2ea4a",
+            "windows": "1:530293043583:web:79b6a1a71d0cb89ba2ea4a"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

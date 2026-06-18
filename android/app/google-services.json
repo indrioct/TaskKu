@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "530293043583",
+    "project_id": "taskku-app",
+    "storage_bucket": "taskku-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530293043583:android:e6e98fe068581f4fa2ea4a",
+        "android_client_info": {
+          "package_name": "com.example.task_ku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKeCXX7uLmym-xFQJTfKZLNv3p0Pu8bw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
